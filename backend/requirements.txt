@@ -1,0 +1,13 @@
+langchain
+langchain_community
+langchain_text_splitters
+langchain_huggingface
+langchain_google_genai
+langchain_core
+flask
+flask_cors
+python-dotenv
+youtube_transcript_api
+pytube
+sentence-transformers
+faiss-cpu
